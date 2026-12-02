@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -6,6 +7,7 @@
   <meta name="description" content="Ocean Research Mozambique — a digital portfolio of oceanographic analyses, satellite observations and marine science in Mozambique.">
   <meta name="theme-color" content="#062b45">
   <title>Ocean Research Mozambique | Scientific Portfolio</title>
+
   <style>
     :root{
       --navy:#062b45; --blue:#087eae; --cyan:#48c2d8; --pale:#eaf6fa;
@@ -88,35 +90,60 @@
     footer{background:#041f33;color:#c5dce5;padding:28px 24px}
     .footer-inner{max-width:1180px;margin:auto;display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;font-size:12px}
     .backtop{color:#8ee1ec;font-weight:800}
-    @media(max-width:850px){.navlinks{display:none;position:absolute;left:0;right:0;top:64px;background:#062b45;padding:18px 24px 24px;flex-direction:column;align-items:flex-start}.navlinks.open{display:flex}.menu-btn{display:block}.intro-grid,.data-layout,.contact{grid-template-columns:1fr}.cards{grid-template-columns:1fr 1fr}.reference-grid{grid-template-columns:1fr 1fr}}
-    @media(max-width:560px){.hero-inner{padding:75px 22px 82px}.section{padding:62px 20px}.cards,.research-grid,.reference-grid{grid-template-columns:1fr}.brand{font-size:13px}.hero p{font-size:16px}}
+
+    @media(max-width:850px){
+      .navlinks{display:none;position:absolute;left:0;right:0;top:64px;background:#062b45;padding:18px 24px 24px;flex-direction:column;align-items:flex-start}
+      .navlinks.open{display:flex}
+      .menu-btn{display:block}
+      .intro-grid,.data-layout,.contact{grid-template-columns:1fr}
+      .cards{grid-template-columns:1fr 1fr}
+      .reference-grid{grid-template-columns:1fr 1fr}
+    }
+    @media(max-width:560px){
+      .hero-inner{padding:75px 22px 82px}
+      .section{padding:62px 20px}
+      .cards,.research-grid,.reference-grid{grid-template-columns:1fr}
+      .brand{font-size:13px}
+      .hero p{font-size:16px}
+    }
   </style>
 </head>
+
 <body>
+
   <header class="topbar">
     <nav class="nav" aria-label="Main navigation">
       <a class="brand" href="#home">
         <span class="brand-mark">〰</span>
         <span>OCEAN RESEARCH<small>MOZAMBIQUE</small></span>
       </a>
+
       <button class="menu-btn" id="menuBtn" aria-label="Open navigation" aria-expanded="false">☰</button>
+
       <div class="navlinks" id="navLinks">
-        <a href="#home">Home</a><a href="#about">About</a><a href="#analyses">Analyses</a>
-        <a href="#data">Data & Visualisation</a><a href="#references">References</a><a href="#contact">Contact</a>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#analyses">Analyses</a>
+        <a href="#data">Data & Visualisation</a>
+        <a href="#references">References</a>
+        <a href="#contact">Contact</a>
       </div>
     </nav>
   </header>
 
   <main>
+
     <section class="hero" id="home">
       <div class="hero-inner">
         <div class="eyebrow">Digital scientific portfolio · Oceanography</div>
         <h1>Understanding the ocean through data.</h1>
         <p>A digital space for presenting oceanographic analyses, satellite observations and environmental processes along the coast of Mozambique.</p>
+
         <div class="actions">
           <a class="btn btn-primary" href="#analyses">Explore the analyses&nbsp; →</a>
           <a class="btn btn-outline" href="#about">About this project</a>
         </div>
+
         <div class="hero-note">MOZAMBIQUE · MARINE SCIENCE · SATELLITE OCEANOGRAPHY</div>
       </div>
     </section>
@@ -127,12 +154,18 @@
         <h2>Oceanographic research in Mozambique</h2>
         <p>This website is a digital portfolio for communicating scientific work based on oceanographic data and observations.</p>
       </div>
+
       <div class="intro-grid">
         <div class="intro-panel">
           <p>The portfolio focuses on the interpretation of ocean processes using satellite imagery, marine environmental datasets, maps and scientific visualisations. Particular attention is given to the central Mozambican coast and the Sofala Bank.</p>
           <p>Each analysis will describe its scientific question, study area, data sources, processing approach, results and interpretation. Figures and conclusions will be added after the underlying datasets have been processed and checked.</p>
-          <span class="tag">Satellite observations</span><span class="tag">Physical oceanography</span><span class="tag">Ocean colour</span><span class="tag">Mozambique</span>
+
+          <span class="tag">Satellite observations</span>
+          <span class="tag">Physical oceanography</span>
+          <span class="tag">Ocean colour</span>
+          <span class="tag">Mozambique</span>
         </div>
+
         <div class="focus-card">
           <h3>From observations to understanding</h3>
           <p>Connecting oceanographic questions with reliable data, transparent methods and clear scientific communication.</p>
@@ -146,9 +179,15 @@
         <h2>Research topics</h2>
         <p>Two initial analysis areas are proposed for the portfolio. Their results, maps and figures should be populated with the actual processed data.</p>
       </div>
+
       <div class="research-grid">
+
         <article class="research-card">
-          <div class="research-visual wave"><div class="wave-lines"></div><span class="visual-label">Internal waves · SAR observations</span></div>
+          <div class="research-visual wave">
+            <div class="wave-lines"></div>
+            <span class="visual-label">Internal waves · SAR observations</span>
+          </div>
+
           <div class="research-body">
             <span class="kicker">Analysis 01</span>
             <h3>Internal waves over the Sofala Bank</h3>
@@ -157,8 +196,13 @@
             <div class="placeholder">Content to be completed with the selected Sentinel-1 scenes, verified crest coordinates and calculated results.</div>
           </div>
         </article>
+
         <article class="research-card">
-          <div class="research-visual chl"><div class="chl-dots"></div><span class="visual-label">Ocean colour · Chlorophyll-a</span></div>
+          <div class="research-visual chl">
+            <div class="chl-dots"></div>
+            <span class="visual-label">Ocean colour · Chlorophyll-a</span>
+          </div>
+
           <div class="research-body">
             <span class="kicker">Analysis 02</span>
             <h3>Chlorophyll-a variability</h3>
@@ -167,6 +211,7 @@
             <div class="placeholder">Content to be completed with the relevant Copernicus Marine or other validated chlorophyll-a products.</div>
           </div>
         </article>
+
       </div>
     </section>
 
@@ -176,22 +221,46 @@
         <h2>Evidence-led ocean science</h2>
         <p>Datasets and visualisations will be documented so that visitors can understand where the data came from and how they were analysed.</p>
       </div>
+
       <div class="data-layout">
+
         <div class="data-copy">
           <h3>Data sources</h3>
           <p>Potential sources for the analyses, subject to the product and variables selected for each study.</p>
+
           <div class="source-list">
-            <div class="source"><span>🛰️</span><span><b>Copernicus Marine</b><br>Marine and ocean-colour products</span></div>
-            <div class="source"><span>🌍</span><span><b>European Space Agency</b><br>Sentinel satellite observations</span></div>
-            <div class="source"><span>🌡️</span><span><b>NOAA</b><br>Ocean and climate data resources</span></div>
-            <div class="source"><span>🌊</span><span><b>Argo</b><br>In-situ ocean observations</span></div>
+            <div class="source">
+              <span>🛰️</span>
+              <span><b>Copernicus Marine</b><br>Marine and ocean-colour products</span>
+            </div>
+
+            <div class="source">
+              <span>🌍</span>
+              <span><b>European Space Agency</b><br>Sentinel satellite observations</span>
+            </div>
+
+            <div class="source">
+              <span>🌡️</span>
+              <span><b>NOAA</b><br>Ocean and climate data resources</span>
+            </div>
+
+            <div class="source">
+              <span>🌊</span>
+              <span><b>Argo</b><br>In-situ ocean observations</span>
+            </div>
           </div>
         </div>
+
         <div class="visual-box">
           <h3>Scientific figures and maps</h3>
           <p style="color:var(--muted);font-size:14px">This area will display maps, time series, comparisons and other figures produced from the real datasets.</p>
-          <div class="chart-placeholder">Your validated map or graph will appear here.<br><br>Include units, colour scale, date, data source and figure caption.</div>
+
+          <div class="chart-placeholder">
+            Your validated map or graph will appear here.<br><br>
+            Include units, colour scale, date, data source and figure caption.
+          </div>
         </div>
+
       </div>
     </section>
 
@@ -201,29 +270,106 @@
         <h2>Data transparency and scientific references</h2>
         <p>Every analysis should cite the exact dataset, product version, access date where relevant, and scientific literature used to support its interpretation.</p>
       </div>
+
       <div class="reference-grid">
-        <a class="reference" href="https://marine.copernicus.eu/" target="_blank" rel="noopener"><b>Copernicus Marine</b><span>Marine data products and documentation ↗</span></a>
-        <a class="reference" href="https://www.esa.int/" target="_blank" rel="noopener"><b>European Space Agency</b><span>Satellite missions and information ↗</span></a>
-        <a class="reference" href="https://www.noaa.gov/" target="_blank" rel="noopener"><b>NOAA</b><span>Ocean and atmospheric resources ↗</span></a>
-        <a class="reference" href="https://argo.ucsd.edu/" target="_blank" rel="noopener"><b>Argo Programme</b><span>Global in-situ ocean observations ↗</span></a>
+        <a class="reference" href="https://marine.copernicus.eu/" target="_blank" rel="noopener">
+          <b>Copernicus Marine</b>
+          <span>Marine data products and documentation ↗</span>
+        </a>
+
+        <a class="reference" href="https://www.esa.int/" target="_blank" rel="noopener">
+          <b>European Space Agency</b>
+          <span>Satellite missions and information ↗</span>
+        </a>
+
+        <a class="reference" href="https://www.noaa.gov/" target="_blank" rel="noopener">
+          <b>NOAA</b>
+          <span>Ocean and atmospheric resources ↗</span>
+        </a>
+
+        <a class="reference" href="https://argo.ucsd.edu/" target="_blank" rel="noopener">
+          <b>Argo Programme</b>
+          <span>Global in-situ ocean observations ↗</span>
+        </a>
       </div>
-      <p style="font-size:12px;color:var(--muted);margin-top:18px">The links above are institutional data-source portals, not citations for specific scientific findings. Add full bibliographic references to each published analysis.</p>
+
+      <p style="font-size:12px;color:var(--muted);margin-top:18px">
+        The links above are institutional data-source portals, not citations for specific scientific findings. Add full bibliographic references to each published analysis.
+      </p>
     </section>
+
+    <!-- UPDATED CONTACT SECTION -->
 
     <section class="section" id="contact">
       <div class="contact">
+
         <div>
           <div class="kicker">05 / Author</div>
           <h2>About the researcher</h2>
-          <p style="color:var(--muted)">This portfolio is prepared as an academic digital space for sharing oceanographic analyses and communicating research results.</p>
+          <p style="color:var(--muted)">
+            This portfolio is prepared as an academic digital space for sharing oceanographic analyses, scientific research and communicating research results.
+          </p>
         </div>
+
         <div class="contact-panel">
-          <h3 style="margin:0;color:var(--navy)">Amilton Roberto Muhosse</h3>
-          <p>Oceanographic research portfolio<br>Universidade Eduardo Mondlane · Mozambique</p>
-          <p style="font-size:12px">Add an academic email address or professional profile here if you wish to make it public.</p>
+
+          <h3 style="margin:0;color:var(--navy)">
+            Amilton Roberto Muhosse
+          </h3>
+
+          <p>
+            Oceanographic Research Portfolio<br>
+            Universidade Eduardo Mondlane · Mozambique
+          </p>
+
+          <div style="display:grid;gap:16px;margin-top:22px">
+
+            <div>
+              <span style="font-size:13px;font-weight:800;color:var(--navy)">
+                ✉ Email
+              </span><br>
+              <a href="mailto:amilton.muhosse@uem.ac.mz"
+                 style="color:var(--blue);font-size:14px">
+                amilton.muhosse@uem.ac.mz
+              </a>
+            </div>
+
+            <div>
+              <span style="font-size:13px;font-weight:800;color:var(--navy)">
+                ☎ Telephone
+              </span><br>
+              <a href="tel:+258876984482"
+                 style="color:var(--blue);font-size:14px">
+                +258 876 984 482
+              </a>
+            </div>
+
+            <div>
+              <span style="font-size:13px;font-weight:800;color:var(--navy)">
+                💬 WhatsApp
+              </span><br>
+              <a href="https://wa.me/258845609941"
+                 target="_blank"
+                 rel="noopener"
+                 style="color:#168b57;font-size:14px;font-weight:700">
+                +258 845 609 941
+              </a>
+            </div>
+
+            <a href="https://wa.me/258845609941?text=Hello%20Amilton%2C%20I%20visited%20your%20Ocean%20Research%20Mozambique%20website."
+               target="_blank"
+               rel="noopener"
+               class="btn btn-primary"
+               style="margin-top:8px;width:fit-content">
+              Contact me on WhatsApp →
+            </a>
+
+          </div>
         </div>
+
       </div>
     </section>
+
   </main>
 
   <footer>
@@ -232,20 +378,28 @@
       <a class="backtop" href="#home">Back to top ↑</a>
     </div>
   </footer>
+
   <script>
     const menuBtn = document.getElementById('menuBtn');
     const navLinks = document.getElementById('navLinks');
+
     menuBtn.addEventListener('click', () => {
       const isOpen = navLinks.classList.toggle('open');
       menuBtn.setAttribute('aria-expanded', String(isOpen));
       menuBtn.textContent = isOpen ? '✕' : '☰';
     });
-    navLinks.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
-      navLinks.classList.remove('open');
-      menuBtn.setAttribute('aria-expanded', 'false');
-      menuBtn.textContent = '☰';
-    }));
-    document.getElementById('year').textContent = new Date().getFullYear();
+
+    navLinks.querySelectorAll('a').forEach(link =>
+      link.addEventListener('click', () => {
+        navLinks.classList.remove('open');
+        menuBtn.setAttribute('aria-expanded', 'false');
+        menuBtn.textContent = '☰';
+      })
+    );
+
+    document.getElementById('year').textContent =
+      new Date().getFullYear();
   </script>
+
 </body>
 </html>
